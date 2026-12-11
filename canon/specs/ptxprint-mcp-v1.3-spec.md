@@ -207,7 +207,7 @@ Returns the runtime-fetched governance policy plus the self-report header dictio
 }
 ```
 
-Behavior: resolve the policy through the three-tier fallback chain (per planning-ledger D-T7, mirroring oddkit's `telemetry_policy` pattern verbatim):
+Behavior: resolve the policy through the three-tier fallback chain (per planning-ledger D-T7, mirroring oddkit's `telemetry{action:policy}` pattern verbatim):
 
 1. **`knowledge_base`** — fetch this article live via `web_fetch` against `raw.githubusercontent.com`. Cache-busted via etag/If-None-Match where supported. On success, response carries `governance_source: "knowledge_base"`.
 2. **`bundled`** — if the live fetch fails (network error, non-200, malformed), serve a copy bundled into the Worker at deploy time. Marked `governance_source: "bundled"`. Slightly stale by definition (refreshed each deploy); never silently misleading.

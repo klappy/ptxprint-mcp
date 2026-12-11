@@ -30,7 +30,7 @@ intended_consumer: "AI agent submitting jobs to the PTXprint MCP server, or AI a
 
 ## How to use this KB
 
-This document is an **index**. Detail lives in chapter articles under `canon/articles/`. Fetch the chapter that answers your immediate question via `oddkit_get`.
+This document is an **index**. Detail lives in chapter articles under `canon/articles/`. Fetch the chapter that answers your immediate question via `oddkit execute{action:get}`.
 
 The articles are designed for progressive disclosure — read what you need, ignore the rest. Cross-references between articles use `klappy://` URIs.
 

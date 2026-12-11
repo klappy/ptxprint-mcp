@@ -99,7 +99,7 @@ The list of templates is **not** maintained as a static index. Static indexes dr
 
 `depth=2` returns the full top document. If the top result isn't what you wanted, `depth=3` returns the top result plus the next two ranked docs in full.
 
-**To enumerate every template** (e.g. to populate a UI picker), use the canon catalog tool against the PTXprint MCP knowledge base — for example via `oddkit_catalog` with the PTXprint MCP repo as the knowledge base. Filter the result list to paths starting with `canon/templates/`. The filesystem is authoritative.
+**To enumerate every template** (e.g. to populate a UI picker), use the canon catalog tool against the PTXprint MCP knowledge base — for example via `oddkit execute{action:catalog}` with the PTXprint MCP repo as the knowledge base. Filter the result list to paths starting with `canon/templates/`. The filesystem is authoritative.
 
 The natural-language query is the path most agents will use. The catalog enumeration is for tooling that needs the complete list.
 
