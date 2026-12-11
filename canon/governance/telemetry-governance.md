@@ -267,7 +267,7 @@ Analytics Engine data expires after 3 months. Ad-hoc aggregate snapshots may be 
 
 ### Policy Resolution at Runtime
 
-`telemetry_policy` returns this document, but it does not hardcode it. The tool resolves the policy through a three-tier fallback chain (per planning-ledger D-T7, mirroring oddkit's `telemetry_policy` pattern verbatim):
+`telemetry_policy` returns this document, but it does not hardcode it. The tool resolves the policy through a three-tier fallback chain (per planning-ledger D-T7, mirroring oddkit's `telemetry{action:policy}` pattern verbatim):
 
 1. **`knowledge_base`** — fetch this document live from `klappy/ptxprint-mcp` via the canon retrieval path. This is the primary source; if it succeeds the response carries `governance_source: "knowledge_base"` and the freshest text the maintainer has shipped.
 2. **`bundled`** — if the canon fetch fails (network error, 404, malformed response), serve a copy bundled into the Worker at deploy time. Marked `governance_source: "bundled"`. Slightly stale by definition; never silently misleading.
